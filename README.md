@@ -166,6 +166,7 @@ Zenodo обычно предоставляет:
 - [CONTRIBUTING.md](CONTRIBUTING.md) — правила внесения вкладов.
 - [CITATION.cff](CITATION.cff) — машинно-читаемые сведения для цитирования.
 - [\.zenodo.json](.zenodo.json) — метаданные архивной публикации.
+- [CHANGELOG.md](CHANGELOG.md) — состав и история релизов.
 
 ## 9. Авторство и связь с FOBOS
 
