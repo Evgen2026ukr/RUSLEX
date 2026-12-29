@@ -5,6 +5,10 @@ type: software
 authors:
   - family-names: "Александров"
     given-names: "Вячеслав Федорович"
+contact:
+  - family-names: "Александров"
+    given-names: "Вячеслав Федорович"
+    email: "lexan0816@gmail.com"
 version: "0.1.0"
 date-released: "2026-12-29"
 repository-code: "https://github.com/Evgen2026ukr/RUSLEX"
