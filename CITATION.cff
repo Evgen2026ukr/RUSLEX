@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use or refer to RUSLEX, please cite the specific released version."
+title: "RUSLEX: Русская лексическая информационная система"
+type: software
+authors:
+  - family-names: "Александров"
+    given-names: "Вячеслав Федорович"
+version: "0.1.0"
+date-released: "2026-12-29"
+repository-code: "https://github.com/Evgen2026ukr/RUSLEX"
+url: "https://github.com/Evgen2026ukr/RUSLEX"
+license: "AGPL-3.0-or-later"
+keywords:
+  - "лексическая база данных"
+  - "русский язык"
+  - "лексикография"
+  - "нейросимвольный искусственный интеллект"
+  - "языковые ресурсы"
+  - "SQLite"
+abstract: >-
+  RUSLEX is an independent lexical infrastructure project for the FOBOS
+  neuro-symbolic AI agent. It is designed to represent lemmas, senses,
+  grammatical features, inflected forms, translations, lexical relations,
+  examples and contextual material while preserving source provenance and
+  licensing metadata. The first public release documents the project and
+  its licensing model; it does not contain the completed lexical database
+  or third-party corpora.
