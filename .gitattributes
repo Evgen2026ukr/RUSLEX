@@ -1,0 +1,1 @@
+database/releases/*.sqlite3.zst filter=lfs diff=lfs merge=lfs -text

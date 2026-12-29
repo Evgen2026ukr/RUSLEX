@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.bak_*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.journal
+*.wal
+*.shm
+.DS_Store
