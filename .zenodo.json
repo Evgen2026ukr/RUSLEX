@@ -1,0 +1,24 @@
+{
+  "upload_type": "software",
+  "title": "RUSLEX: Russian Lexical Information System (Русская лексическая информационная система)",
+  "creators": [
+    {
+      "name": "Александров, Вячеслав Федорович"
+    }
+  ],
+  "description": "RUSLEX is an independent lexical infrastructure project for the FOBOS neuro-symbolic AI agent. It is designed to represent lemmas, senses, grammatical features, inflected forms, translations, lexical relations, examples and contextual material while preserving source provenance and licensing metadata. The first public release (v0.1.0) documents the project, its architecture and licensing policy. It does not contain the completed lexical database, third-party corpora or a ready-to-install software package. Russian is the primary language; English is a supporting language. German translation material is present in the inspected OpenRussian source snapshot and is planned for import. Third-party data are not included in this release and remain subject to their own licenses.",
+  "version": "0.1.0",
+  "publication_date": "2026-12-29",
+  "license": "AGPL-3.0-or-later",
+  "keywords": [
+    "RUSLEX",
+    "lexical database",
+    "Russian language",
+    "lexicography",
+    "neuro-symbolic AI",
+    "language resources",
+    "SQLite",
+    "FOBOS"
+  ],
+  "language": "rus"
+}
