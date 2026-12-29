@@ -20,5 +20,6 @@
     "SQLite",
     "FOBOS"
   ],
-  "language": "rus"
+  "language": "rus",
+  "access_right": "open"
 }
