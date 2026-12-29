@@ -6,7 +6,7 @@
       "name": "Александров, Вячеслав Федорович"
     }
   ],
-  "description": "RUSLEX is an independent lexical infrastructure project for the FOBOS neuro-symbolic AI agent. It is designed to represent lemmas, senses, grammatical features, inflected forms, translations, lexical relations, examples and contextual material while preserving source provenance and licensing metadata. The first public release (v0.1.0) documents the project, its architecture and licensing policy. It does not contain the completed lexical database, third-party corpora or a ready-to-install software package. Russian is the primary language; English is a supporting language. German translation material is present in the inspected OpenRussian source snapshot and is planned for import. Third-party data are not included in this release and remain subject to their own licenses.",
+  "description": "RUSLEX is an independent lexical infrastructure project for the FOBOS neuro-symbolic AI agent. The v0.1.0 GitHub release is a documentation release and does not contain the SQLite database, import scripts, SQL schema or third-party corpora. A complete OpenRussian-based SQLite database has since been imported and technically validated in the local development environment, but it is not part of this repository snapshot. The local sentence records retain Tatoeba identifiers but do not yet include contributor usernames; attribution matching remains pending before a public database release. Original software components are licensed under AGPL-3.0-or-later where the project has sufficient rights; third-party datasets remain subject to their own licenses.",
   "version": "0.1.0",
   "publication_date": "2026-12-29",
   "license": "AGPL-3.0-or-later",

@@ -23,9 +23,11 @@ keywords:
   - "SQLite"
 abstract: >-
   RUSLEX is an independent lexical infrastructure project for the FOBOS
-  neuro-symbolic AI agent. It is designed to represent lemmas, senses,
-  grammatical features, inflected forms, translations, lexical relations,
-  examples and contextual material while preserving source provenance and
-  licensing metadata. The first public release documents the project and
-  its licensing model; it does not contain the completed lexical database
-  or third-party corpora.
+  neuro-symbolic AI agent. The v0.1.0 GitHub release documents the project,
+  its architecture and licensing model; it does not contain the lexical
+  database, import scripts, SQL schema or third-party corpora. A complete
+  OpenRussian-based SQLite database has since been imported and validated
+  locally, but it is not part of this released repository snapshot. The
+  local sentence table retains Tatoeba identifiers but does not yet include
+  contributor usernames; author matching and attribution integration remain
+  pending before a public database release.
